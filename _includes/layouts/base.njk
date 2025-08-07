@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{ title or "Gift Genius Clone" }}</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <h1 class="site-title"><a href="/">{{ site.title or "Gift Genius Clone" }}</a></h1>
+        <nav class="site-nav">
+          <a href="/">Home</a>
+          <a href="/categories/">Gifts</a>
+          <a href="/about/">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="wrap main-wrap">
+      <main class="content">
+        {{ content | safe }}
+      </main>
+
+      <aside class="sidebar">
+        <section class="widget">
+          <h3>About</h3>
+          <p>Quick gift ideas, reviews and deals.</p>
+        </section>
+        <section class="widget">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="/search/label/Gadgets">Gadgets</a></li>
+            <li><a href="/search/label/Top+Picks">Top Picks</a></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© {{ site.year or "2025" }} {{ site.title or "Gift Genius Clone" }}</p>
+      </div>
+    </footer>
+  </body>
+</html>

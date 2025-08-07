@@ -1,0 +1,18 @@
+---
+layout: _includes/layouts/base.njk
+title: Home
+---
+
+<section class="product-grid">
+  {% for product in collections.products %}
+    <article class="product-card">
+      <a href="{{ product.url }}">
+        <img src="{{ product.data.image }}" alt="{{ product.data.title }}">
+        <h2>{{ product.data.title }}</h2>
+      </a>
+      <p class="price">{{ product.data.price }}</p>
+      <p class="excerpt">{{ product.templateContent | safe | truncate(120) }}</p>
+      <p class="buy"><a class="btn" href="{{ product.data.amazon_link }}" target="_blank" rel="noopener">Buy on Amazon</a></p>
+    </article>
+  {% endfor %}
+</section>
